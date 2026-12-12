@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #101010;
+    color: white;
+}
+
+/* Header */
+
+header {
+    background-color: #181818;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e50914;
+}
+
+/* Home Page Banner */
+
+.hero {
+    min-height: 500px;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #e50914;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero-content h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background-color: #e50914;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background-color: #b20710;
+}
+
+/* Featured Movie */
+
+.featured {
+    padding: 50px 8%;
+}
+
+.featured h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.featured-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #1d1d1d;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.featured-card img {
+    width: 40%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.featured-info h3 {
+    color: #e50914;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.featured-info p {
+    line-height: 1.7;
+    color: #cccccc;
+}
+
+/* Movies Page */
+
+.movies-section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.movies-section h2 {
+    font-size: 35px;
+    color: #e50914;
+}
+
+.subtitle {
+    margin: 15px 0 35px;
+    color: #cccccc;
+    font-size: 18px;
+}
+
+/* Movie Cards */
+
+.movie-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.movie-card {
+    background-color: #1d1d1d;
+    width: 280px;
+    padding: 15px;
+    border-radius: 10px;
+
+    box-shadow: 0 4px 12px
+        rgba(0, 0, 0, 0.4);
+
+    transition: transform 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-8px);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.movie-card h3 {
+    margin: 15px 0;
+    font-size: 22px;
+}
+
+.movie-card p {
+    color: #bbbbbb;
+}
+
+.movie-card h4 {
+    color: #ffc107;
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #181818;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 10px;
+    }
+
+    .hero-content h2 {
+        font-size: 32px;
+    }
+
+    .featured-card {
+        flex-direction: column;
+    }
+
+    .featured-card img {
+        width: 100%;
+    }
+
+    .movie-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .movie-card {
+        width: 100%;
+        max-width: 320px;
+    }
+}
